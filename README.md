@@ -35,7 +35,9 @@ It's space for information in package. It's main part of Arinc 429 you could sen
 It's health test for the package. It shows, is that sensor gives wrong information or not? like border checkpoint for information.
 
 <img width="320" height="113" alt="vivaldi_NjkrCX85X9" src="https://github.com/user-attachments/assets/3030fd16-afbf-423d-acde-121cdac36a21" />
+
 The table shows the codes with their situation.
+
 
 **32nd BIT Parity bit:**
 
@@ -48,6 +50,7 @@ odd parity, and the differential voltage behavior but I'm not a programmer (i ho
 described these rules to an AI and it helped me write the Python code.
 I then tested the results against my own calculations.
 This is an educational project and may not fully reflect real systems.
+
 
 
 ***How to Use:***
