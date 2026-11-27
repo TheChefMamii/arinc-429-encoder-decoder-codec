@@ -60,3 +60,6 @@ This is an educational project and may not fully reflect real systems.
 4. The receiver section decodes it and checks parity.
 
 On Linux you may need: `sudo apt install python3-tk`
+
+<img width="902" height="822" alt="image" src="https://github.com/user-attachments/assets/915e2ab6-9b76-42bd-b923-5045e3c26511" />
+
