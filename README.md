@@ -3,13 +3,13 @@ This is a system that displays standard values and errors within an ARINC 429 sy
 
 ARINC 429 is not a box or something, it's at E&E bay as a way for communication between computers like Autopilot Computer(FMC), GPS receiver, Cockpit screens. It's just wire harness on E&E bay but it's special for Airplane safety. It has twisted pair cable for protecting from electromagnetic interference and make flight safer.
 
-Let's learn about that mysterious cable which is very important.
+**Let's learn about that mysterious cable which is very important.**
 
 How could some wire be seriously important for flights what's their purpose?
 
 They use twisted cable and voltage difference for keeping electromagnetic interference away from signals because they are carrying data. It's like plane's vein which is carrying blood to heart no blood, no life for planes.
 
-In what form does this 2-wire carry data?
+**In what form does this 2-wire carry data?**
 
 They carry it with 32 bits. like 32 package but only 19 package for message or data others helps it.
 
