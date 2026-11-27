@@ -13,8 +13,10 @@ In what form does this 2-wire carry data?
 
 They carry it with 32 bits. like 32 package but only 19 package for message or data others helps it.
 
-The image of that 32 bits.
+
 <img width="601" height="159" alt="vivaldi_EVSxCBNgb7" src="https://github.com/user-attachments/assets/0220d69a-f280-4cfc-b145-a1e039e9bc80" />
+
+The image of that 32 bits.
 
 As you see it has parts for different things. Do u imagine just 0 and 1 has toooo much value for computers and makes so many works for humanity?
 
